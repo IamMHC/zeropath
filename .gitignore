@@ -1,0 +1,34 @@
+# Go
+auth-server/vendor/
+auth-server/*.db
+auth-server/*.db-wal
+auth-server/*.db-shm
+
+# Zig
+relay/zig-out/
+relay/.zig-cache/
+core/zig-out/
+core/.zig-cache/
+
+# Rust / Tauri
+client/src-tauri/target/
+client/node_modules/
+client/dist/
+
+# Secrets
+*.env
+.env.*
+secrets/
+deploy/config.env
+deploy/state.env
+
+# Linux cross-compiled binaries
+bin/linux/
+
+# Local build outputs
+bin/zeropath-*
+client/src-tauri/binaries/zeropath-*
+
+# OS
+.DS_Store
+Thumbs.db

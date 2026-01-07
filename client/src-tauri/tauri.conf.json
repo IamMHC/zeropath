@@ -1,0 +1,43 @@
+{
+  "productName": "ZeroPath",
+  "version": "1.0.0",
+  "identifier": "gg.zeropath.client",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "pnpm build",
+    "beforeDevCommand": "pnpm dev"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "ZeroPath",
+        "width": 960,
+        "height": 620,
+        "resizable": false,
+        "decorations": false,
+        "transparent": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "externalBin": [
+      "binaries/zeropath-daemon"
+    ],
+    "macOS": {
+      "infoPlist": "Info.plist"
+    }
+  }
+}
